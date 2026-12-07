@@ -2,7 +2,7 @@ class SunoCli < Formula
   desc "Zero-dependency CLI for Suno's official MCP API (OAuth 2.1 + PKCE)"
   homepage "https://github.com/Ouyang-Yu/suno-cli"
   url "https://github.com/Ouyang-Yu/suno-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "97eea0a64de62aeebdf040db6e97a53142bd32b4dddfcf9326a2dca0f05e0618"
   license "MIT"
   head "https://github.com/Ouyang-Yu/suno-cli.git", branch: "main"
 
